@@ -1,0 +1,2 @@
+# SolidWorks-Python_Automation
+
